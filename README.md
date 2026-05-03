@@ -206,22 +206,10 @@ Efficiently managing our time became crucial to meet project deadlines.
 - [Time Series Data Documentation](https://data.covid19india.org/documentation/timeseries.min.html)
 
 
-## Project Presentation
-- [View Project Presentation](https://www.canva.com/design/DAFt2HnMon8/pphQziAJYXAQuC90RBRqMw/view?utm_content=DAFt2HnMon8&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink#3)
-
-
-## Team Members
-- [Vishwanath J](https://github.com/Vishwanath-J-25?tab=repositories)
-- [Fardin khan](https://github.com/Fardin-Data)
-- [Sachin Yadav](https://github.com/sachinyadav22)
-- [Vanshpal Singh](https://github.com/vanshpalsingh?tab=following)
-
-
 ## License
 This project is licensed under the MIT License, allowing you to use, modify, and distribute the code and visuals while maintaining the original license terms.
 
 ---
 
-For questions or feedback, please contact: vishwanathj2525@gmail.com
+For questions or feedback, please contact: rohitkhobare2005@gmail.com
 
-Enjoy exploring the project!
